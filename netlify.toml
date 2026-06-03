@@ -1,0 +1,9 @@
+[build.environment]
+  # The Firebase Web "apiKey" in Firebase.js is a public client identifier, not a
+  # secret. Firebase web API keys are meant to be embedded in client-side code and
+  # shipped to the browser; access is enforced by Firebase Security Rules and App
+  # Check, not by keeping this value private (see Firebase docs). Netlify's smart
+  # secret detection matches its Google API-key format and fails the build, so the
+  # known-safe value is safelisted here to clear the false positive while keeping
+  # secret scanning enabled for everything else.
+  SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyD3v5PCT5zWZqB2kmja4726IBmKUWN3E4k"
